@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://threadhub.alwaysdata.net/">
+<a href="https://taha-67.github.io/ThreadHub/">
   <picture>
     <source media="(max-width: 600px)" srcset="docs/readme/hero-threadhub-mobile.svg">
     <img src="docs/readme/hero-threadhub.svg" width="100%" alt="ThreadHub — Where ideas connect. Discussions branch. Community discussion forum with nested Chikari replies, Ctrl+K command search, reputation XP, 730 GIFs, and four adaptive themes." />
@@ -8,15 +8,16 @@
 </a>
 
 <p>
-  <a href="https://threadhub.alwaysdata.net/"><img src="https://img.shields.io/badge/Live-alwaysdata.net-8E1F36?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=php" alt="Open live ThreadHub forum" /></a>
-  <a href="https://taha-67.github.io/ThreadHub-Community-Forum/"><img src="https://img.shields.io/badge/Preview-GitHub_Pages-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=githubpages" alt="Open static Obsidian Bordeaux preview" /></a>
+  <a href="https://taha-67.github.io/ThreadHub/"><img src="https://img.shields.io/badge/Demo-GitHub_Pages-8E1F36?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=githubpages" alt="Open interactive GitHub Pages preview (simulated local state)" /></a>
+  <a href="https://threadhub.alwaysdata.net/"><img src="https://img.shields.io/badge/Live_Backend-alwaysdata.net-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=php" alt="Open live ThreadHub PHP and MariaDB forum" /></a>
   <a href="#local-setup"><img src="https://img.shields.io/badge/Setup-Local_XAMPP-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=mariadb" alt="Local setup overview" /></a>
-  <a href="https://github.com/Taha-67/ThreadHub-Community-Forum/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/Release-v2.0.0-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=github" alt="Release v2.0.0" /></a>
+  <a href="https://github.com/Taha-67/ThreadHub/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/Release-v2.0.0-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=github" alt="Release v2.0.0" /></a>
 </p>
 
 <p>
   <b>ThreadHub</b> is a full-stack community discussion forum built with PHP 8.3, PDO, and MariaDB.<br/>
-  Start focused discussions, follow branching replies without losing context, and switch across four adaptive themes.
+  Start focused discussions, follow branching replies without losing context, and switch across four adaptive themes.<br/>
+  <sub>The <a href="https://taha-67.github.io/ThreadHub/">GitHub Pages demo</a> runs a simulated client-side preview; the <a href="https://threadhub.alwaysdata.net/">live forum</a> runs the full PHP and MariaDB backend.</sub>
 </p>
 
 </div>
@@ -42,7 +43,7 @@
   </picture>
 </a>
 
-<a href="https://taha-67.github.io/ThreadHub-Community-Forum/">
+<a href="https://taha-67.github.io/ThreadHub/">
   <picture>
     <source media="(max-width: 600px)" srcset="docs/readme/mod-03-themes-mobile.svg">
     <img src="docs/readme/mod-03-themes.svg" width="100%" alt="03 Themes and 3-Column Shell — Live transitions across OLED Black, Dark, Light, and System themes with collapsible sidebars saved per user." />
@@ -121,7 +122,7 @@
 <summary><sub><b>Genuine application screenshots</b> — 12 unedited desktop &amp; mobile captures off the running PHP 8.3 &amp; MariaDB app</sub></summary>
 <br/>
 
-<sub><i>Captured directly from the live Obsidian Bordeaux interface (live forum persists to MariaDB; <a href="https://taha-67.github.io/ThreadHub-Community-Forum/">GitHub Pages preview</a> runs simulated local state).</i></sub>
+<sub><i>Captured directly from the live Obsidian Bordeaux interface (<a href="https://taha-67.github.io/ThreadHub/">GitHub Pages demo</a> runs simulated local state; <a href="https://threadhub.alwaysdata.net/">live forum</a> persists to MariaDB).</i></sub>
 
 <br/>
 <br/>
