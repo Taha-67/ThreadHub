@@ -119,49 +119,49 @@
 <div align="center">
 
 <details>
-<summary><b>Genuine application screenshots</b> — 12 unedited desktop &amp; mobile captures off the running PHP 8.3 &amp; MariaDB app</summary>
+<summary><b>Genuine application screenshots</b> — 12 unedited desktop &amp; mobile captures (PHP 8.3 &amp; MariaDB)</summary>
 
 <p><sub><i>Captured directly from the live Obsidian Bordeaux interface (<a href="https://taha-67.github.io/ThreadHub/">GitHub Pages demo</a> runs simulated client-side state; <a href="https://threadhub.alwaysdata.net/">live forum</a> persists to MariaDB).</i></sub></p>
 
 <br/>
 <br/>
 
-<img src="docs/readme/plain-desktop-feed.jpg" width="400" alt="Desktop OLED feed" />
-<img src="docs/readme/plain-desktop-thread.jpg" width="400" alt="Desktop nested Chikari thread" />
+<img src="docs/readme/plain-desktop-feed.jpg" width="48%" alt="Desktop OLED feed" />
+<img src="docs/readme/plain-desktop-thread.jpg" width="48%" alt="Desktop nested Chikari thread" />
 
 <sub><b>Desktop OLED Feed</b> &nbsp;·&nbsp; <b>Nested Reply Tree</b></sub>
 
 <br/>
 <br/>
 
-<img src="docs/readme/plain-desktop-search.jpg" width="400" alt="Desktop Ctrl+K command search" />
-<img src="docs/readme/plain-desktop-composer.jpg" width="400" alt="Desktop composer with 730-GIF picker" />
+<img src="docs/readme/plain-desktop-search.jpg" width="48%" alt="Desktop Ctrl+K command search" />
+<img src="docs/readme/plain-desktop-composer.jpg" width="48%" alt="Desktop composer with 730-GIF picker" />
 
 <sub><b>Ctrl+K Command Search</b> &nbsp;·&nbsp; <b>Composer &amp; 730-GIF Picker</b></sub>
 
 <br/>
 <br/>
 
-<img src="docs/readme/plain-desktop-profile.jpg" width="400" alt="Desktop member profile and six badges" />
-<img src="docs/readme/plain-desktop-light.jpg" width="400" alt="Desktop Light theme feed" />
+<img src="docs/readme/plain-desktop-profile.jpg" width="48%" alt="Desktop member profile and six badges" />
+<img src="docs/readme/plain-desktop-light.jpg" width="48%" alt="Desktop Light theme feed" />
 
 <sub><b>Member Profile &amp; Badges</b> &nbsp;·&nbsp; <b>Light Theme</b></sub>
 
 <br/>
 <br/>
 
-<img src="docs/readme/plain-desktop-auth.jpg" width="400" alt="Living Thread authentication scene" />
-<img src="docs/readme/plain-desktop-rules.jpg" width="400" alt="Community handbook, rules, and FAQ" />
+<img src="docs/readme/plain-desktop-auth.jpg" width="48%" alt="Living Thread authentication scene" />
+<img src="docs/readme/plain-desktop-rules.jpg" width="48%" alt="Community handbook, rules, and FAQ" />
 
 <sub><b>Living Thread Auth</b> &nbsp;·&nbsp; <b>Rules &amp; FAQ Handbook</b></sub>
 
 <br/>
 <br/>
 
-<img src="docs/readme/plain-mobile-feed.jpg" width="196" alt="Mobile OLED feed" />
-<img src="docs/readme/plain-mobile-drawer.jpg" width="196" alt="Mobile navigation drawer" />
-<img src="docs/readme/plain-mobile-replies.jpg" width="196" alt="Mobile Light theme replies" />
-<img src="docs/readme/plain-mobile-auth.jpg" width="196" alt="Mobile Living Thread sign-in" />
+<img src="docs/readme/plain-mobile-feed.jpg" width="23%" alt="Mobile OLED feed" />
+<img src="docs/readme/plain-mobile-drawer.jpg" width="23%" alt="Mobile navigation drawer" />
+<img src="docs/readme/plain-mobile-replies.jpg" width="23%" alt="Mobile Light theme replies" />
+<img src="docs/readme/plain-mobile-auth.jpg" width="23%" alt="Mobile Living Thread sign-in" />
 
 <sub><b>Mobile Feed</b> &nbsp;·&nbsp; <b>Drawer</b> &nbsp;·&nbsp; <b>Mobile Light Replies</b> &nbsp;·&nbsp; <b>Mobile Auth</b></sub>
 
