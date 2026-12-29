@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="34" viewBox="0 0 144 34" role="img" aria-label="Release v2.0.0">
+  <title>Release v2.0.0</title>
+  <rect x="0.75" y="0.75" width="142.5" height="32.5" rx="16.25" fill="#0F0508" stroke="#5E1225" stroke-opacity="0.82"/>
+  <text x="72" y="21" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#F3ECEE">RELEASE <tspan fill="#D45B72">v2.0.0</tspan></text>
+</svg>

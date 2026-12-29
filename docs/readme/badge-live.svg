@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="34" viewBox="0 0 192 34" role="img" aria-label="Live PHP Backend — alwaysdata.net">
+  <title>Live PHP Backend — alwaysdata.net</title>
+  <rect x="0.75" y="0.75" width="190.5" height="32.5" rx="16.25" fill="#13060B" stroke="#8E1F36" stroke-opacity="0.72"/>
+  <circle cx="18" cy="17" r="3" fill="#D45B72"/>
+  <text x="29" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#F3ECEE">LIVE <tspan fill="#C9BEC2">·</tspan> <tspan fill="#E4889B">PHP &amp; MARIADB</tspan></text>
+</svg>

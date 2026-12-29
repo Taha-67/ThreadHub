@@ -8,10 +8,10 @@
 </a>
 
 <p>
-  <a href="https://taha-67.github.io/ThreadHub/"><img src="https://img.shields.io/badge/Demo-GitHub_Pages-8E1F36?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=githubpages" alt="Open interactive GitHub Pages preview (simulated local state)" /></a>
-  <a href="https://threadhub.alwaysdata.net/"><img src="https://img.shields.io/badge/Live_Backend-alwaysdata.net-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=php" alt="Open live ThreadHub PHP and MariaDB forum" /></a>
-  <a href="#local-setup"><img src="https://img.shields.io/badge/Setup-Local_XAMPP-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=mariadb" alt="Local setup overview" /></a>
-  <a href="https://github.com/Taha-67/ThreadHub/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/Release-v2.0.0-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=github" alt="Release v2.0.0" /></a>
+  <a href="https://taha-67.github.io/ThreadHub/"><img src="docs/readme/badge-demo.svg" alt="Open interactive GitHub Pages demo (simulated client-side state)" /></a>
+  <a href="https://threadhub.alwaysdata.net/"><img src="docs/readme/badge-live.svg" alt="Open live ThreadHub PHP and MariaDB forum on alwaysdata.net" /></a>
+  <a href="#local-setup"><img src="docs/readme/badge-setup.svg" alt="Local setup overview" /></a>
+  <a href="https://github.com/Taha-67/ThreadHub/releases/tag/v2.0.0"><img src="docs/readme/badge-release.svg" alt="Release v2.0.0" /></a>
 </p>
 
 <p>
@@ -89,7 +89,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/readme/title-04-mobile.svg">
-  <img src="docs/readme/title-04.svg" width="100%" alt="04 Toolkit and Stack — The stack behind ThreadHub." />
+  <img src="docs/readme/title-04.svg" width="100%" alt="04 Technology Stack — The stack behind ThreadHub." />
 </picture>
 
 <picture>
@@ -119,10 +119,9 @@
 <div align="center">
 
 <details>
-<summary><sub><b>Genuine application screenshots</b> — 12 unedited desktop &amp; mobile captures off the running PHP 8.3 &amp; MariaDB app</sub></summary>
-<br/>
+<summary><b>Genuine application screenshots</b> — 12 unedited desktop &amp; mobile captures off the running PHP 8.3 &amp; MariaDB app</summary>
 
-<sub><i>Captured directly from the live Obsidian Bordeaux interface (<a href="https://taha-67.github.io/ThreadHub/">GitHub Pages demo</a> runs simulated local state; <a href="https://threadhub.alwaysdata.net/">live forum</a> persists to MariaDB).</i></sub>
+<p><sub><i>Captured directly from the live Obsidian Bordeaux interface (<a href="https://taha-67.github.io/ThreadHub/">GitHub Pages demo</a> runs simulated client-side state; <a href="https://threadhub.alwaysdata.net/">live forum</a> persists to MariaDB).</i></sub></p>
 
 <br/>
 <br/>
@@ -168,8 +167,10 @@
 
 </details>
 
+<br/>
+
 <details>
-<summary><sub><b>Selectable setup commands, database architecture &amp; complete technical specification</b></sub></summary>
+<summary><b>Selectable setup commands, database architecture &amp; complete technical specification</b></summary>
 <br/>
 
 <div align="left">
@@ -215,10 +216,10 @@ php database/seed.php
 </picture>
 
 <p align="center">
-  <a href="SRS/SRS_ThreadHub_v1.pdf"><img src="https://img.shields.io/badge/SRS_v1-PDF_Spec-8E1F36?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=adobeacrobatreader" alt="Software Requirements Specification PDF" /></a>
-  <a href="Report/ThreadHub_Project_Report_v2.pdf"><img src="https://img.shields.io/badge/Report_v2-Engineering_PDF-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=bookstack" alt="Engineering Report v2 PDF" /></a>
-  <a href="docs/BACKEND.md"><img src="https://img.shields.io/badge/Reference-Backend_&_API-5E1225?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=markdown" alt="Backend and API reference" /></a>
-  <a href="frontend/forum/shared/ASSET_LICENSING.md"><img src="https://img.shields.io/badge/Notices-Asset_Licensing-3A0B17?style=for-the-badge&labelColor=080305&logoColor=F3ECEE&logo=opensourceinitiative" alt="Third-party asset licenses and credits" /></a>
+  <a href="SRS/SRS_ThreadHub_v1.pdf"><img src="docs/readme/badge-srs.svg" alt="Software Requirements Specification PDF" /></a>
+  <a href="Report/ThreadHub_Project_Report_v2.pdf"><img src="docs/readme/badge-report.svg" alt="Engineering Report v2 PDF" /></a>
+  <a href="docs/BACKEND.md"><img src="docs/readme/badge-api.svg" alt="Backend and API reference" /></a>
+  <a href="frontend/forum/shared/ASSET_LICENSING.md"><img src="docs/readme/badge-licensing.svg" alt="Third-party asset licenses and credits" /></a>
 </p>
 
 <br/>
@@ -226,6 +227,6 @@ php database/seed.php
 <a href="https://threadhub.alwaysdata.net/">
   <picture>
     <source media="(max-width: 600px)" srcset="docs/readme/footer-threadhub-mobile.svg">
-    <img src="docs/readme/footer-threadhub.svg" width="100%" alt="ThreadHub — Where ideas connect. Discussions branch." />
+    <img src="docs/readme/footer-threadhub.svg" width="100%" alt="ThreadHub — Open the live PHP and MariaDB forum on alwaysdata.net" />
   </picture>
 </a>
