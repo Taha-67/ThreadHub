@@ -15,9 +15,7 @@
 </p>
 
 <p>
-  <b>ThreadHub</b> is a full-stack community discussion forum built with PHP 8.3, PDO, and MariaDB.<br/>
-  Start focused discussions, follow branching replies without losing context, and switch across four adaptive themes.<br/>
-  <sub>The <a href="https://taha-67.github.io/ThreadHub/">GitHub Pages demo</a> runs a simulated client-side preview; the <a href="https://threadhub.alwaysdata.net/">live forum</a> runs the full PHP and MariaDB backend.</sub>
+  <sub><b>Interactive demo:</b> <a href="https://taha-67.github.io/ThreadHub/">GitHub Pages</a> (simulated client-side state) &nbsp;·&nbsp; <b>Live backend:</b> <a href="https://threadhub.alwaysdata.net/">alwaysdata.net</a> (PHP 8.3 &amp; MariaDB)</sub>
 </p>
 
 </div>
